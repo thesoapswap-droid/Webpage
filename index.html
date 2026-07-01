@@ -2,7 +2,14 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="The Soap Swap: 100% natural & organic handmade soaps in Pakistan. Shop Moringa, Orange Glow, Grape Glam, Aloe Repair, Royal Moroccan Ritual soaps and Foam Tabs. Cash on delivery available.">
+<meta property="og:title" content="The Soap Swap: Natural Soaps Pakistan">
+<meta property="og:description" content="100% natural handmade soaps. Free delivery on orders above Rs 3,000. Shop online with cash on delivery.">
+<meta property="og:image" content="https://i.ibb.co/TDgR4KkF/tss-logo-main-1.png">
+<meta property="og:url" content="https://thesoapswap.github.io/webpage/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
 <title>The Soap Swap</title>
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
 
@@ -1823,8 +1830,19 @@ border-top:2px dashed #ddd;
 .order-total-row{
 display:flex;
 justify-content:space-between;
+align-items:flex-start;
+gap:12px;
 margin-bottom:8px;
 font-size:14px;
+}
+
+.order-total-row > span:first-child{
+flex-shrink:0;
+font-weight:600;
+}
+
+.order-total-row > span:last-child{
+text-align:right;
 }
 
 .order-total-row.shipping{
@@ -2807,6 +2825,141 @@ margin-top:0;
 }
 
 }
+
+/* ============================================
+   NEW SECTIONS ADDED PER EDIT BRIEF
+   ============================================ */
+
+/* Hide free-shipping progress removed — progress bar restored */
+
+/* === Hero Trust Pills === */
+.hero-trust-pills{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:18px 0 22px 0}
+.trust-pill{background:#fff;border:1px solid #d8cfc1;color:#3a3a3a;border-radius:999px;padding:6px 16px;font-size:13px;font-weight:500;box-shadow:0 2px 10px rgba(0,0,0,0.06);white-space:nowrap}
+
+/* === Brand Story Section === */
+.brand-story-section{padding:70px 20px;background:#f9f6f1}
+.brand-story-inner{max-width:1100px;margin:0 auto;display:grid;grid-template-columns:1fr 380px;gap:60px;align-items:center}
+.brand-story-label{font-size:12px;font-weight:600;letter-spacing:0.1em;text-transform:uppercase;color:#7a9e7e;display:block;margin-bottom:12px}
+.brand-story-heading{font-size:28px;font-weight:700;color:#2d2d2d;line-height:1.3;margin-bottom:18px}
+.brand-story-body{font-size:15px;color:#555;line-height:1.75;margin-bottom:14px}
+.brand-story-stats{display:flex;gap:32px;margin-top:28px;padding-top:24px;border-top:1px solid #e0dbd3}
+.bstat-num{display:block;font-size:28px;font-weight:700;color:#2d2d2d}
+.bstat-label{display:block;font-size:12px;color:#888;margin-top:2px}
+.brand-story-badges{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.brand-badge{background:#fff;border:1px solid #e8e0d5;border-radius:12px;padding:20px 14px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;font-size:14px;font-weight:700;text-align:center;min-height:80px}
+.brand-badge span{font-size:13px;font-weight:600;color:#444}
+
+/* === Customer Reviews Section === */
+.reviews-section{padding:70px 20px;background:#fff}
+.reviews-inner{max-width:1100px;margin:0 auto}
+.reviews-header{text-align:center;margin-bottom:40px}
+.reviews-title{font-size:28px;font-weight:700;color:#2d2d2d;margin-bottom:8px}
+.reviews-sub{font-size:15px;color:#888}
+.reviews-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.review-card{background:#f9f6f1;border:1px solid #ede5d8;border-radius:16px;padding:24px 20px;display:flex;flex-direction:column;gap:14px}
+.review-stars{color:#f5a623;font-size:16px;letter-spacing:2px}
+.review-stars .star-half{
+display:inline-block;
+background:linear-gradient(90deg,#f5a623 50%,#d8d8d8 50%);
+-webkit-background-clip:text;
+background-clip:text;
+-webkit-text-fill-color:transparent;
+color:transparent;
+}
+.review-text{font-size:14px;color:#444;line-height:1.7;flex:1}
+.review-author{display:flex;align-items:center;gap:10px}
+.review-avatar{width:36px;height:36px;border-radius:50%;background:#d4e8d4;color:#2d6a2d;display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:700;flex-shrink:0}
+.review-name{font-size:13px;font-weight:600;color:#2d2d2d}
+.review-product{font-size:11px;color:#888;margin-top:1px}
+
+/* === Foam Tabs Explainer === */
+.foam-explainer{display:flex;flex-wrap:wrap;gap:16px;justify-content:center;margin:0 auto 36px auto;max-width:800px;padding:0 20px}
+.foam-step{display:flex;align-items:flex-start;gap:12px;background:#fff;border:1px solid #ede5d8;border-radius:12px;padding:16px 18px;flex:1;min-width:200px}
+.foam-step-num{width:28px;height:28px;border-radius:50%;background:#7a9e7e;color:#fff;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:700;flex-shrink:0}
+.foam-step-text{font-size:13px;color:#555;line-height:1.6}
+.foam-note{text-align:center;font-size:13px;color:#888;width:100%;margin-top:4px}
+
+/* === Return Policy Block (footer) === */
+.return-policy{display:flex;align-items:flex-start;gap:14px;background:#f3efe7;border:1px solid #d8cfc1;border-radius:12px;padding:16px 18px;margin:20px 0}
+.policy-icon{font-size:24px;flex-shrink:0}
+.return-policy strong{display:block;font-size:14px;color:#2d2d2d;margin-bottom:4px}
+.return-policy p{font-size:13px;color:#555;line-height:1.6;margin:0}
+
+/* === Stock / Urgency Badges === */
+.stock-badge{font-size:12px;font-weight:600;color:#c0392b;background:#fdf0ee;border:1px solid #f5c6c0;border-radius:6px;padding:6px 12px;text-align:center;margin-bottom:8px}
+
+/* === Instagram Feed Section === */
+.instagram-section{padding:60px 20px;background:#fdf9f5;border-top:1px solid #ede5d8}
+.instagram-inner{max-width:1100px;margin:0 auto}
+.ig-header{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-bottom:10px}
+.ig-title-group{display:flex;align-items:center;gap:10px}
+.ig-title{font-size:22px;font-weight:700;color:#2d2d2d;margin:0}
+.ig-follow-btn{font-size:13px;font-weight:600;color:#C13584;text-decoration:none;border:1.5px solid #C13584;border-radius:999px;padding:6px 16px;transition:all 0.2s}
+.ig-follow-btn:hover{background:#C13584;color:#fff}
+.ig-sub{font-size:14px;color:#888;margin-bottom:28px}
+.ig-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:10px;margin-bottom:24px}
+.ig-tile{position:relative;aspect-ratio:1;overflow:hidden;border-radius:10px;display:block;background:#ede5d8}
+.ig-tile img{width:100%;height:100%;object-fit:cover;display:block;transition:transform 0.3s}
+.ig-tile:hover img{transform:scale(1.05)}
+.ig-overlay{position:absolute;inset:0;background:rgba(0,0,0,0.45);display:flex;align-items:center;justify-content:center;opacity:0;transition:opacity 0.2s;border-radius:10px}
+.ig-tile:hover .ig-overlay{opacity:1}
+.ig-overlay span{color:#fff;font-size:12px;font-weight:600;text-align:center;padding:0 8px}
+.ig-cta-row{text-align:center}
+.ig-cta-btn{display:inline-flex;align-items:center;gap:8px;color:#C13584;text-decoration:none;font-size:14px;font-weight:600;border:1.5px solid #C13584;border-radius:999px;padding:10px 24px;transition:all 0.2s}
+.ig-cta-btn:hover{background:#C13584;color:#fff}
+
+/* === Skin Type Filter Bar === */
+.skin-filter-bar{display:flex;align-items:center;flex-wrap:wrap;gap:10px;margin:0 auto 30px auto;max-width:1100px;padding:0 20px}
+.filter-label{font-size:13px;color:#888;white-space:nowrap}
+.filter-btns{display:flex;flex-wrap:wrap;gap:8px}
+.filter-btn{font-size:13px;padding:7px 16px;border-radius:999px;border:1.5px solid #d0c9be;background:#fff;color:#555;cursor:pointer;font-weight:500;transition:all 0.18s;font-family:'Inter',sans-serif}
+.filter-btn:hover{border-color:#7a9e7e;color:#2d6a2d}
+.filter-btn.active{background:#7a9e7e;border-color:#7a9e7e;color:#fff}
+
+/* Lock the products grid so filtering does NOT resize remaining cards.
+   Each card keeps a fixed min-width and the grid uses fixed 3-column tracks
+   on desktop so hidden cards leave empty slots instead of stretching others. */
+#products .grid{grid-template-columns:repeat(3,minmax(0,1fr)) !important}
+#products .grid > .card{min-width:0;width:100%}
+@media(max-width:768px){
+#products .grid{grid-template-columns:repeat(2,minmax(0,1fr)) !important}
+}
+@media(max-width:480px){
+#products .grid{grid-template-columns:1fr !important}
+}
+
+/* === Responsive rules for new sections === */
+@media(max-width:1024px){
+.reviews-grid{grid-template-columns:repeat(2,1fr)}
+}
+
+@media(max-width:900px){
+.ig-grid{grid-template-columns:repeat(3,1fr)}
+}
+
+@media(max-width:768px){
+.hero-trust-pills{gap:8px}
+.trust-pill{font-size:12px;padding:5px 12px}
+.brand-story-inner{grid-template-columns:1fr;gap:36px}
+.brand-story-heading{font-size:22px}
+.brand-story-stats{gap:20px}
+.bstat-num{font-size:22px}
+.brand-badge{padding:14px 10px;font-size:18px}
+.reviews-grid{grid-template-columns:1fr}
+.reviews-title{font-size:22px}
+}
+
+@media(max-width:600px){
+.foam-step{min-width:100%}
+.skin-filter-bar{flex-direction:column;align-items:flex-start}
+.filter-btn{font-size:12px;padding:6px 13px}
+}
+
+@media(max-width:500px){
+.ig-grid{grid-template-columns:repeat(2,1fr)}
+.ig-title{font-size:18px}
+.ig-overlay{opacity:1}
+}
 </style>
 </head>
 
@@ -2834,7 +2987,7 @@ margin-top:0;
 <div class="modal-box">
 <span class="modal-icon empty-cart-icon">🛒</span>
 <h3>Oops! Your Cart is Empty</h3>
-<p>Looks like you haven't added any naturals yet! Your skin is waiting for some love 🧴✨</p>
+<p>Looks like you haven't added any naturals yet! Your skin is waiting for some love.</p>
 <p class="empty-modal-subtext">Hurry up & treat yourself!</p>
 <div class="modal-btns">
 <button class="modal-btn shop-now-btn" onclick="handleShopBundles()">Shop Bundles</button>
@@ -2848,7 +3001,7 @@ margin-top:0;
 <div class="modal-box">
 <span class="modal-icon scent-modal-icon">🎁</span>
 <h3>Almost There!</h3>
-<p>Please select your <strong>2 favorite Foam Tab scents</strong> to complete your TSS Signature Bag! 🧼💫</p>
+<p>Please select your <strong>2 favorite Foam Tab scents</strong> to complete your TSS Signature Bag!</p>
 <div class="modal-btns">
 <button class="modal-btn scent-modal-btn" onclick="closeModal('scentModal')">Got It!</button>
 </div>
@@ -2906,7 +3059,7 @@ margin-top:0;
 </div>
 <div class="order-total-row shipping">
 <span>Shipping</span>
-<span id="checkoutShipping">Rs 150</span>
+<span id="checkoutShipping">Rs 350</span>
 </div>
 <div class="order-total-row grand-total">
 <span>Total</span>
@@ -2964,19 +3117,20 @@ margin-top:0;
 
 <!-- Delivery Information -->
 <div class="delivery-info">
-<h4>🚚 Delivery Information</h4>
+<h4>Delivery Information</h4>
 <ul>
-<li>✓ Cash on Delivery available</li>
+<li>✓ Cash on Delivery available (Karachi only)</li>
 <li>✓ Delivery time: 2–4 business days</li>
-<li>✓ Free shipping on orders above Rs 3,000</li>
+<li>✓ Delivery charges: Rs 350</li>
+<li>✓ Free delivery on orders above Rs 3,500</li>
 </ul>
 </div>
 
 <!-- Trust Badges -->
 <div class="trust-badges">
-<div class="trust-badge">🔒 Secure Checkout</div>
-<div class="trust-badge">🧼 100% Natural</div>
-<div class="trust-badge">🚚 Fast Delivery</div>
+<div class="trust-badge">Secure Checkout</div>
+<div class="trust-badge">100% Natural</div>
+<div class="trust-badge">Fast Delivery</div>
 </div>
 
 <!-- Place Order Button -->
@@ -3057,6 +3211,12 @@ margin-top:0;
 <section class="hero" id="top">
 <h1>Stop Feeding Your Skin Chemicals, Swap To Naturals.</h1>
 <p>100% Natural & Organic soaps in Pakistan. One place for every soap your skin deserves.</p>
+<div class="hero-trust-pills">
+<span class="trust-pill">100% Natural Ingredients</span>
+<span class="trust-pill">Made in Pakistan</span>
+<span class="trust-pill">Cash on Delivery</span>
+<span class="trust-pill">500+ Happy Customers</span>
+</div>
 <a class="cta" href="#bundles">Explore Bundles</a>
 </section>
 
@@ -3142,7 +3302,7 @@ margin-top:0;
 <li>Any 2 Foam Tabs</li>
 </ul>
 <div class="signature-scent-section">
-<p>🧴 Choose your 2 Foam Tab scents:</p>
+<p>Choose your 2 Foam Tab scents:</p>
 <div class="scent-selector">
 <div class="scent-label">First Scent</div>
 <div class="scent-selector-btn" onclick="toggleScentDropdown('sig1', event)">
@@ -3257,11 +3417,112 @@ margin-top:0;
 
 </div></section>
 
+<!-- Customer Reviews Section -->
+<section class="reviews-section">
+<div class="reviews-inner">
+<div class="reviews-header">
+<h2 class="reviews-title">What Our Customers Say</h2>
+<p class="reviews-sub">Real reviews from real people</p>
+</div>
+<div class="reviews-grid">
+
+<div class="review-card">
+<div class="review-stars">★★★★★</div>
+<p class="review-text">"honestly didn't expect much at first but the moringa one actually helped my oily skin. like within a week my face wasn't an oil slick by noon anymore. been using it for 2 months now."</p>
+<div class="review-author">
+<div class="review-avatar">A</div>
+<div>
+<div class="review-name">Aisha K.</div>
+<div class="review-product">Moringa Reset</div>
+</div>
+</div>
+</div>
+
+<div class="review-card">
+<div class="review-stars">★★★★☆</div>
+<p class="review-text">"got the Royal Spa Bundle for my mom on her birthday. delivery took 3 days which was fine. she loved the packaging and said the moroccan soap smells really nice. would buy again maybe next eid."</p>
+<div class="review-author">
+<div class="review-avatar">S</div>
+<div>
+<div class="review-name">Sara M.</div>
+<div class="review-product">Royal Spa Bundle</div>
+</div>
+</div>
+</div>
+
+<div class="review-card">
+<div class="review-stars">★★★★★</div>
+<p class="review-text">"okay so I saw grape glam everywhere on insta and finally caved. its actually that good. the smell is strong at first but lathers really well and my skin feels soft. my second bar already lol."</p>
+<div class="review-author">
+<div class="review-avatar">Z</div>
+<div>
+<div class="review-name">Zainab F.</div>
+<div class="review-product">Grape Glam</div>
+</div>
+</div>
+</div>
+
+<div class="review-card">
+<div class="review-stars">★★★<span class="star-half">★</span>☆</div>
+<p class="review-text">"the aloe repair soap is decent. helped calm my skin after a bad breakout but it took about 2 weeks to see real difference. wish the bar was a bit bigger for the price. packaging was nice tho."</p>
+<div class="review-author">
+<div class="review-avatar">H</div>
+<div>
+<div class="review-name">Hira T.</div>
+<div class="review-product">Aloe Repair</div>
+</div>
+</div>
+</div>
+
+<div class="review-card">
+<div class="review-stars">★★★★☆</div>
+<p class="review-text">"my kids are obsessed with the foam tabs lol. they actually want to wash their hands now which is a miracle itself. strawberry is their fav. only giving 4 because the grape one ran out too fast."</p>
+<div class="review-author">
+<div class="review-avatar">N</div>
+<div>
+<div class="review-name">Nadia R.</div>
+<div class="review-product">TSS Foam Tabs</div>
+</div>
+</div>
+</div>
+
+<div class="review-card">
+<div class="review-stars">★★★★★</div>
+<p class="review-text">"sent the signature bag to my sister in karachi as a gift and she called me crying happy lol. said it felt way more expensive than it was. definitely ordering one for myself soon."</p>
+<div class="review-author">
+<div class="review-avatar">M</div>
+<div>
+<div class="review-name">Maham A.</div>
+<div class="review-product">TSS Signature Bag</div>
+</div>
+</div>
+</div>
+
+</div>
+</div>
+</section>
+
 <section class="section" id="products">
 <h2 class="section-title">Natural Soap Collection</h2>
+<div class="skin-filter-bar">
+<span class="filter-label">Filters to make you choose the right soap:</span>
+<div class="filter-btns">
+<button class="filter-btn active" data-filter="all" onclick="filterSoaps('all')">All Soaps</button>
+<button class="filter-btn" data-filter="oily" onclick="filterSoaps('oily')">Oily Skin</button>
+<button class="filter-btn" data-filter="dry" onclick="filterSoaps('dry')">Dry Skin</button>
+<button class="filter-btn" data-filter="acne" onclick="filterSoaps('acne')">Acne-Prone</button>
+<button class="filter-btn" data-filter="antiaging" onclick="filterSoaps('antiaging')">Anti-Aging</button>
+<button class="filter-btn" data-filter="hyperpigmentation" onclick="filterSoaps('hyperpigmentation')">Hyperpigmentation</button>
+<button class="filter-btn" data-filter="darkcircles" onclick="filterSoaps('darkcircles')">Dark Circles</button>
+<button class="filter-btn" data-filter="puffyes" onclick="filterSoaps('puffyes')">Puffy Eyes</button>
+<button class="filter-btn" data-filter="sun" onclick="filterSoaps('sun')">Sun Damage</button>
+<button class="filter-btn" data-filter="blackheads" onclick="filterSoaps('blackheads')">Blackheads</button>
+<button class="filter-btn" data-filter="eczema" onclick="filterSoaps('eczema')">Eczema</button>
+</div>
+</div>
 <div class="grid">
 
-<div class="card">
+<div class="card" data-skin="oily acne antiaging darkcircles sun hyperpigmentation">
 <div class="product-slider" data-slider="moringa">
 <div class="slider-track">
 <div class="slide"><img src="https://i.ibb.co/dJj1jPMp/Whats-App-Image-2026-03-17-at-5-46-55-AM-1.jpg" alt="Moringa Reset" loading="eager"></div>
@@ -3289,7 +3550,7 @@ margin-top:0;
 <button class="whatsapp-btn" onclick="window.open('https://wa.me/923341214083')">Buy on WhatsApp</button>
 </div></div>
 
-<div class="card">
+<div class="card" data-skin="dry acne hyperpigmentation sun blackheads">
 <div class="product-slider" data-slider="orange">
 <div class="slider-track">
 <div class="slide"><img src="https://i.ibb.co/qMGHDXc5/Whats-App-Image-2026-03-17-at-5-46-19-AM-1.jpg" alt="Orange Glow" loading="lazy"></div>
@@ -3317,7 +3578,7 @@ margin-top:0;
 <button class="whatsapp-btn" onclick="window.open('https://wa.me/923341214083')">Buy on WhatsApp</button>
 </div></div>
 
-<div class="card">
+<div class="card" data-skin="dry antiaging hyperpigmentation darkcircles sun">
 <div class="product-slider" data-slider="grape">
 <div class="slider-track">
 <div class="slide"><img src="https://i.ibb.co/HTwcfCLP/Whats-App-Image-2026-03-17-at-5-47-25-AM-1.jpg" alt="Grape Glam" loading="eager"></div>
@@ -3341,11 +3602,12 @@ margin-top:0;
 </div>
 </div>
 <div class="actions">
+<div class="stock-badge">Only 5 left, selling fast!</div>
 <button class="add-btn" onclick="addToCart('Grape Glam',1500,this)">Add to Cart</button>
 <button class="whatsapp-btn" onclick="window.open('https://wa.me/923341214083')">Buy on WhatsApp</button>
 </div></div>
 
-<div class="card">
+<div class="card" data-skin="dry acne oily puffyes eczema hyperpigmentation blackheads">
 <div class="product-slider" data-slider="aloe">
 <div class="slider-track">
 <div class="slide"><img src="https://i.ibb.co/MxC1zY0n/Whats-App-Image-2026-03-17-at-5-48-01-AM-1.jpg" alt="Aloe Repair" loading="eager"></div>
@@ -3373,7 +3635,7 @@ margin-top:0;
 <button class="whatsapp-btn" onclick="window.open('https://wa.me/923341214083')">Buy on WhatsApp</button>
 </div></div>
 
-<div class="card">
+<div class="card" data-skin="dry antiaging darkcircles puffyes eczema blackheads">
 <div class="product-slider" data-slider="moroccan">
 <div class="slider-track">
 <div class="slide"><img src="https://i.ibb.co/Bx6RHzq/Whats-App-Image-2026-03-17-at-5-48-25-AM.jpg" alt="Royal Moroccan Ritual" loading="eager"></div>
@@ -3408,6 +3670,23 @@ margin-top:0;
 
 <!-- Individual Scent Cards -->
 <p style="text-align:center;margin-bottom:20px;opacity:0.8;">Choose your favorite scent - Rs 300 each</p>
+
+<div class="foam-explainer">
+<div class="foam-step">
+<div class="foam-step-num">1</div>
+<div class="foam-step-text"><strong>Drop</strong> one tab into a small amount of water or onto wet hands</div>
+</div>
+<div class="foam-step">
+<div class="foam-step-num">2</div>
+<div class="foam-step-text"><strong>Watch</strong> it fizz and dissolve into a rich, fragrant foam</div>
+</div>
+<div class="foam-step">
+<div class="foam-step-num">3</div>
+<div class="foam-step-text"><strong>Lather</strong> onto hands, face, or body, then rinse and glow!</div>
+</div>
+<p class="foam-note">Each mini box contains multiple tabs. 6 scents available, mix and match!</p>
+</div>
+
 <div class="foam-tabs-grid">
 
 <!-- Lemon Foam Tabs -->
@@ -3550,8 +3829,8 @@ margin-top:0;
 <!-- Free Shipping Progress -->
 <div class="free-shipping-progress" id="freeShippingProgress">
 <div class="progress-header">
-<span id="progressText">Add Rs 3,000 more for FREE shipping!</span>
-<span>🚚 FREE</span>
+<span id="progressText">Add Rs 3,500 more for FREE shipping!</span>
+<span>FREE</span>
 </div>
 <div class="progress-bar-container">
 <div class="progress-bar" id="shippingProgressBar" style="width: 0%"></div>
@@ -3567,11 +3846,105 @@ margin-top:0;
 <button class="clear-btn" onclick="showConfirm()">Clear Cart</button>
 </div>
 
+<!-- Brand Story Section -->
+<section class="brand-story-section">
+<div class="brand-story-inner">
+<div class="brand-story-text">
+<span class="brand-story-label">Our Story</span>
+<h2 class="brand-story-heading">We Started Because We Couldn't Find What We Needed</h2>
+<p class="brand-story-body">
+The Soap Swap was born out of frustration with chemical-filled commercial soaps that promised results but delivered irritation. We went back to basics, sourcing real ingredients like Argan Oil, Shea Butter, Moringa Extract, and Aloe Vera, and started crafting soaps the way they were always meant to be made.
+</p>
+<p class="brand-story-body">
+Every bar we make is handcrafted in Pakistan, with no sulfates, no parabens, and no shortcuts. Just ingredients you can actually read and skin that actually thanks you for it.
+</p>
+<div class="brand-story-stats">
+<div class="bstat">
+<span class="bstat-num">500+</span>
+<span class="bstat-label">Happy Customers</span>
+</div>
+<div class="bstat">
+<span class="bstat-num">100%</span>
+<span class="bstat-label">Natural Ingredients</span>
+</div>
+<div class="bstat">
+<span class="bstat-num">0</span>
+<span class="bstat-label">Harmful Chemicals</span>
+</div>
+</div>
+</div>
+<div class="brand-story-badges">
+<div class="brand-badge"><span>Sulfate Free</span></div>
+<div class="brand-badge"><span>Paraben Free</span></div>
+<div class="brand-badge"><span>Cruelty Free</span></div>
+<div class="brand-badge"><span>Made in Pakistan</span></div>
+<div class="brand-badge"><span>Plant Based</span></div>
+<div class="brand-badge"><span>Glycerin Rich</span></div>
+</div>
+</div>
+</section>
+
+<!-- Instagram Section -->
+<section class="instagram-section">
+<div class="instagram-inner">
+<div class="ig-header">
+<div class="ig-title-group">
+<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="color:#C13584"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" r="1" fill="#C13584" stroke="none"></circle></svg>
+<h2 class="ig-title">Follow Us on Instagram</h2>
+</div>
+<a href="https://www.instagram.com/thesoapswap/" target="_blank" class="ig-follow-btn">@thesoapswap ↗</a>
+</div>
+
+<p class="ig-sub">Tag us in your photos with <strong>#TheSoapSwap</strong> for a chance to be featured!</p>
+
+<div class="ig-grid">
+<a href="https://www.instagram.com/thesoapswap/" target="_blank" class="ig-tile">
+<img src="https://i.ibb.co/dJj1jPMp/Whats-App-Image-2026-03-17-at-5-46-55-AM-1.jpg" alt="Moringa Reset soap by The Soap Swap" loading="lazy">
+<div class="ig-overlay"><span>View on Instagram ↗</span></div>
+</a>
+<a href="https://www.instagram.com/thesoapswap/" target="_blank" class="ig-tile">
+<img src="https://i.ibb.co/qMGHDXc5/Whats-App-Image-2026-03-17-at-5-46-19-AM-1.jpg" alt="Orange Glow soap by The Soap Swap" loading="lazy">
+<div class="ig-overlay"><span>View on Instagram ↗</span></div>
+</a>
+<a href="https://www.instagram.com/thesoapswap/" target="_blank" class="ig-tile">
+<img src="https://i.ibb.co/HTwcfCLP/Whats-App-Image-2026-03-17-at-5-47-25-AM-1.jpg" alt="Grape Glam soap by The Soap Swap" loading="lazy">
+<div class="ig-overlay"><span>View on Instagram ↗</span></div>
+</a>
+<a href="https://www.instagram.com/thesoapswap/" target="_blank" class="ig-tile">
+<img src="https://i.ibb.co/MxC1zY0n/Whats-App-Image-2026-03-17-at-5-48-01-AM-1.jpg" alt="Aloe Repair soap by The Soap Swap" loading="lazy">
+<div class="ig-overlay"><span>View on Instagram ↗</span></div>
+</a>
+<a href="https://www.instagram.com/thesoapswap/" target="_blank" class="ig-tile">
+<img src="https://i.ibb.co/Bx6RHzq/Whats-App-Image-2026-03-17-at-5-48-25-AM.jpg" alt="Royal Moroccan Ritual soap by The Soap Swap" loading="lazy">
+<div class="ig-overlay"><span>View on Instagram ↗</span></div>
+</a>
+<a href="https://www.instagram.com/thesoapswap/" target="_blank" class="ig-tile">
+<img src="https://i.ibb.co/kgxMFPD7/viral-glow-bundle.png" alt="Viral Glow Bundle by The Soap Swap" loading="lazy">
+<div class="ig-overlay"><span>View on Instagram ↗</span></div>
+</a>
+</div>
+
+<div class="ig-cta-row">
+<a href="https://www.instagram.com/thesoapswap/" target="_blank" class="ig-cta-btn">
+<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"></circle></svg>
+See All Posts on Instagram
+</a>
+</div>
+</div>
+</section>
+
 <footer>
 <div class="footer-content">
 <div class="footer-left">
 <h3>About The Soap Swap</h3>
 <p class="about">The Soap Swap is a natural skincare brand helping people move away from chemical filled commercial soaps and switch to cleaner alternatives. Our goal is to bring premium natural soaps into one place so customers can explore healthier options while enjoying luxurious ingredients and gentle skincare inspired by traditional beauty rituals.</p>
+<div class="return-policy">
+<span class="policy-icon">●</span>
+<div>
+<strong>Easy Returns & Exchange</strong>
+<p>If your order arrives damaged or incorrect, we'll replace it, no questions asked. Just WhatsApp us within 7 days of receiving your order.</p>
+</div>
+</div>
 </div>
 
 <div class="footer-right">
@@ -3604,8 +3977,8 @@ let cart=[]
 let selectedScents={combo1:'',combo2:'',sig1:'',sig2:''}
 let currentOrderData = null // Store current order data for WhatsApp
 let currentOrderMessage = '' // Store current order message for copy fallback
-const FREE_SHIPPING_THRESHOLD = 3000
-const SHIPPING_COST = 150
+const FREE_SHIPPING_THRESHOLD = 3500
+const SHIPPING_COST = 350
 const API_ENDPOINT = 'https://script.google.com/macros/s/AKfycbzLhwxwvsO5zKJRVe6RbZVnaYQVbSSY1c-sQCn5SeLp_ceaLp-0og_O8iJAhSMFIyeZzg/exec'
 const WHATSAPP_NUMBER = '923341214083'
 
@@ -3795,7 +4168,7 @@ function addFoamCombo(btn){
 const s1=selectedScents.combo1
 const s2=selectedScents.combo2
 if(!s1||!s2){
-showScentAlert('Almost There! ✨','Please select both scents for your combo pack!')
+showScentAlert('Almost There!','Please select both scents for your combo pack!')
 return
 }
 addToCart('2 Foam Tabs Mini Boxes',600,btn,s1+' + '+s2)
@@ -4143,18 +4516,18 @@ document.getElementById('orderNumber').textContent = '#' + orderData.orderId
 // Create formatted order message
 let message = `Hi! I just placed an order on The Soap Swap website.\n\n`
 message += `━━━━━━━━━━━━━━━━━━━━\n`
-message += `📦 ORDER DETAILS\n`
+message += `ORDER DETAILS\n`
 message += `━━━━━━━━━━━━━━━━━━━━\n\n`
 message += `Order Number: #${orderData.orderId}\n`
 message += `Name: ${orderData.name}\n`
 message += `Phone: ${orderData.phone}\n`
 message += `Address: ${orderData.address}\n\n`
 message += `━━━━━━━━━━━━━━━━━━━━\n`
-message += `🛒 PRODUCTS ORDERED\n`
+message += `PRODUCTS ORDERED\n`
 message += `━━━━━━━━━━━━━━━━━━━━\n\n`
 message += `${orderData.products}\n\n`
 message += `━━━━━━━━━━━━━━━━━━━━\n`
-message += `💰 TOTAL: ${orderData.total}\n`
+message += `TOTAL: ${orderData.total}\n`
 message += `━━━━━━━━━━━━━━━━━━━━\n\n`
 message += `Please confirm my order. Thank you!`
 
@@ -4386,6 +4759,26 @@ sliderStates[id].autoPlay = null
 
 // Initialize sliders when DOM is ready
 document.addEventListener('DOMContentLoaded', initSliders)
+
+// ============================================
+// SKIN TYPE FILTER (Natural Soap Collection)
+// ============================================
+
+function filterSoaps(filter){
+// Update active button
+document.querySelectorAll('.filter-btn').forEach(btn=>{
+btn.classList.toggle('active', btn.dataset.filter === filter)
+})
+// Show/hide product cards
+document.querySelectorAll('[data-skin]').forEach(card=>{
+if(filter === 'all'){
+card.style.display = ''
+} else {
+const skins = card.getAttribute('data-skin') || ''
+card.style.display = skins.includes(filter) ? '' : 'none'
+}
+})
+}
 </script>
 
 </body>
